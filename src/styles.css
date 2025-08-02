@@ -1,0 +1,95 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root {
+  --primary-color: #2c3e50;
+  --secondary-color: #1abc9c;
+}
+
+section {
+  min-height: inherit;
+  margin-top: 87.6px;
+}
+
+@media screen and (min-width: 1024px) {
+  section {
+    margin-top: 88px;
+  }
+}
+
+.home-section,
+.about-section {
+  background-color: var(--secondary-color);
+  padding: 0.5rem;
+}
+
+.home-section > div,
+.about-section > div {
+  margin: 0.5rem;
+}
+
+@media screen and (min-width: 768px) {
+  .about-section {
+    padding: 3rem;
+  }
+  .home-section > div,
+  .about-section > div {
+    margin: 3rem;
+  }
+}
+
+a:link,
+a:visited {
+  color: #fff;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+}
+
+
+/*sections Titles*/
+
+
+.star {
+  position: relative;
+}
+.dark {
+  color: #2c3e50;
+}
+
+.star::before,
+.star::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 23%;
+  height: 4px;
+  background-color: #fff;
+}
+
+.dark .star::before,
+.dark .star::after {
+  background-color: #2c3e50;
+}
+
+.star::before {
+  right: 52%;
+  width: 10%;
+}
+
+.star::after {
+  left: 52%;
+  width: 10%;
+}
+
+.star-container {
+white-space: nowrap;
+}
+
+:host {
+  display: flex;
+  justify-content: center;
+}
+

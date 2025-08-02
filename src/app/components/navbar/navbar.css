@@ -1,0 +1,13 @@
+nav {
+  background-color: var(--primary-color);
+}
+.nav-link{
+  color: white;
+}
+
+
+.link-active {
+  background-color: var(--secondary-color);
+  border-radius: .625rem;
+}
+

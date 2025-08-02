@@ -1,0 +1,32 @@
+.form {
+  width: 100%;
+}
+
+input {
+  border: 1px solid;
+  border-color: transparent transparent #dfe3e6;
+  padding: .9375rem;
+  outline: none;
+}
+
+.btn:hover {
+    --bs-btn-hover-color: white;
+    --bs-btn-hover-bg: var(--secondary-color);
+    --bs-btn-hover-border-color: none;
+}
+
+button
+{
+  background-color: var(--secondary-color);
+  width: fit-content;
+  color: white;
+}
+
+
+
+
+@media screen and (min-width: 768px) {
+  .form {
+    width: 50%;
+  }
+}
